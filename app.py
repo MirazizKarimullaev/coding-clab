@@ -1,0 +1,20 @@
+import turtle
+turtle.speed(10.5)
+turtle.pensize(20)
+turtle.penup()
+turtle.right(90)
+turtle.forward(100)
+turtle.left(90)
+turtle.pencolor("DarkGreen")
+turtle.pendown()
+turtle.back(1000)
+for i in range(100):
+    turtle.forward(10000)
+    turtle.right(90)
+    turtle.forward(3)
+    turtle.right(90)
+    turtle.forward(10000)
+    turtle.left(90)
+    turtle.forward(3)
+    turtle.left(90)
+
